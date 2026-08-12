@@ -46,8 +46,9 @@ pipeline {
 
                 sh '''
                     curl -I http://localhost
-    }
-}                    curl -s http://localhost | grep -q "Jenkins"
-        }
+                    curl -s http://localhost | grep -q "Jenkins"
+                '''
             }
-
+        }
+    }
+}
